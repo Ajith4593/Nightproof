@@ -1,0 +1,8 @@
+{
+  "latencyP95Ms": 320, "successPermille": 998, "queueAgeSec": 10,
+  "healthyReplicas": 5, "dbLagMs": 80, "canaryRequests": 1520,
+  "cpuPercent": 65, "diskFreePercent": 42, "heapPercent": 60,
+  "observationMin": 30, "restartCount": 0, "cacheHitPercent": 97,
+  "threadPoolPercent": 70, "backupAgeMin": 42, "freeConnections": 40,
+  "rollbackSec": 82
+}

@@ -1,0 +1,19 @@
+[
+  {"metric":"latencyP95Ms","value":100,"expected":true},
+  {"metric":"latencyP95Ms","value":700,"expected":false},
+  {"metric":"successPermille","value":994,"expected":false},
+  {"metric":"queueAgeSec","value":45,"expected":true},
+  {"metric":"healthyReplicas","value":2,"expected":false},
+  {"metric":"dbLagMs","value":150,"expected":true},
+  {"metric":"canaryRequests","value":999,"expected":false},
+  {"metric":"cpuPercent","value":13,"expected":true},
+  {"metric":"diskFreePercent","value":15,"expected":true},
+  {"metric":"heapPercent","value":90,"expected":false},
+  {"metric":"observationMin","value":30,"expected":true},
+  {"metric":"restartCount","value":3,"expected":false},
+  {"metric":"cacheHitPercent","value":98,"expected":true},
+  {"metric":"threadPoolPercent","value":0,"expected":true},
+  {"metric":"backupAgeMin","value":65,"expected":false},
+  {"metric":"freeConnections","value":10,"expected":true},
+  {"metric":"rollbackSec","value":84,"expected":true}
+]

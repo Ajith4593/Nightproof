@@ -1,0 +1,21 @@
+{
+  "name": "nightproof",
+  "description": "An overnight mutation testing crew for a release readiness checker",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "node cli.mjs canary.json",
+    "test": "node --test",
+    "build:crew": "tirion \"Read BRIEF.md and the sample checker. Build Nightproof here. Plan first, then implement the whole crew, run all tests and fix failures. Leave publication and all account changes to the owner. Report verified results and remaining work.\""
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.9.0",
+    "@future-agi/omega-memory": "1.9.0",
+    "@future-agi/omega-sdk": "1.9.0"
+  }
+}

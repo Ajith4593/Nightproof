@@ -1,0 +1,18 @@
+[
+  {"metric":"latencyP95Ms","title":"P95 latency","unit":"ms","op":"<=","limit":500},
+  {"metric":"successPermille","title":"Success rate","unit":"‰","op":">=","limit":995},
+  {"metric":"queueAgeSec","title":"Oldest job","unit":"s","op":"<=","limit":45},
+  {"metric":"healthyReplicas","title":"Ready replicas","unit":"pods","op":">=","limit":3},
+  {"metric":"dbLagMs","title":"Replica lag","unit":"ms","op":"<=","limit":150},
+  {"metric":"canaryRequests","title":"Canary traffic","unit":"requests","op":">=","limit":1000},
+  {"metric":"cpuPercent","title":"CPU load","unit":"%","op":"<=","limit":80},
+  {"metric":"diskFreePercent","title":"Free disk","unit":"%","op":">=","limit":15},
+  {"metric":"heapPercent","title":"Heap usage","unit":"%","op":"<=","limit":85},
+  {"metric":"observationMin","title":"Observation time","unit":"min","op":">=","limit":20},
+  {"metric":"restartCount","title":"Container restarts","unit":"restarts","op":"<=","limit":2},
+  {"metric":"cacheHitPercent","title":"Cache hits","unit":"%","op":">=","limit":90},
+  {"metric":"threadPoolPercent","title":"Thread pool usage","unit":"%","op":"<=","limit":75},
+  {"metric":"backupAgeMin","title":"Last backup age","unit":"min","op":"<=","limit":60},
+  {"metric":"freeConnections","title":"Spare DB connections","unit":"slots","op":">=","limit":10},
+  {"metric":"rollbackSec","title":"Rollback duration","unit":"s","op":"<=","limit":90}
+]
